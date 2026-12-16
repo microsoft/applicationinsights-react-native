@@ -1,10 +1,25 @@
 # Releases
 
-## 4.4.3 (November 5th, 2026)
+## 4.4.3 (December 15th, 2026)
 
 ### Changelog
 
+- Updated `@microsoft/applicationinsights-core-js` dependency from `^3.4.6` to `^3.4.7`.
+- Updated the sample app's `@microsoft/applicationinsights-web` dependency from `^3.4.6` to `^3.4.7`.
 - Updated Node.js tooling and CI to use the October 2026 security-patched Node.js runtime baseline.
+- Updated transitive dependencies:
+  - `basic-ftp` from `6.2.1` to `6.2.6`.
+  - `brace-expansion` from `1.1.18` to `1.1.22`.
+  - `compression` from `1.8.1` to `1.8.2`.
+  - `cross-spawn` from `6.0.6` to `6.0.10` and from `7.0.6` to `7.1.2`.
+  - `fast-uri` from `3.1.7` to `3.1.9`.
+  - `ip-address` from `10.7.0` to `10.7.3`.
+  - `joi` from `17.13.7` to `17.13.9`.
+  - `morgan` from `1.12.0` to `1.12.1`.
+  - `qs` from `6.16.0` to `6.17.1`.
+  - `shell-quote` from `1.10.0` to `1.12.0`.
+  - `terser` from `5.51.2` to `5.51.4`.
+  - `ws` from `8.21.3` to `8.23.2`.
 
 ## 4.4.2 (September 9th, 2026)
 
