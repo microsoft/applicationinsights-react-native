@@ -1,6 +1,6 @@
 # Releases
 
-## 4.4.3 (December 15th, 2026)
+## 4.4.3 (January 4th, 2027)
 
 ### Changelog
 
